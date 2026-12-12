@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameOn - Gaming & Study Support</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#080d19;color:white;font-family:Arial,sans-serif}
+.page{min-height:100vh;padding:40px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-bottom:1px solid #25334d}
+.cover{background:radial-gradient(circle,#174b77,#080d19 75%)}
+h1{font-size:55px;color:#39dcff}
+h2{font-size:36px;color:#39dcff}
+p{color:#bdcce0;line-height:1.7;max-width:650px}
+.number{letter-spacing:4px;color:#7892b5}
+.card{background:#142139;border:1px solid #29466c;padding:25px;border-radius:15px;max-width:600px;width:95%;margin:12px}
+.btn{display:inline-block;background:#39dcff;color:#06111d;text-decoration:none;font-weight:bold;padding:12px 22px;border-radius:8px;margin:10px}
+.small{font-size:12px;padding:9px 16px}
+#games{min-height:100vh;padding:70px 15px;text-align:center}
+#gameList{max-width:750px;margin:25px auto;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.game{background:#142139;border:1px solid #29466c;padding:17px 8px;border-radius:10px;color:#39dcff;text-decoration:none;font-weight:bold}
+.game:hover{background:#244365}
+input{padding:14px;width:90%;max-width:450px;border-radius:8px;border:1px solid #39dcff;background:#142139;color:white;font-size:16px}
+@media(max-width:450px){h1{font-size:40px}#gameList{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<section class="page cover">
+<h1>🎮 GAMEON</h1>
+<h2>STUDY SUPPORT</h2>
+<p>Welcome to GameOn! Explore study support, discover useful resources and unlock our gaming directory.</p>
+<a class="btn" href="#page1">START EXPLORING</a>
+</section>
+
+<section class="page" id="page1">
+<span class="number">PAGE 01</span>
+<h2>📚 Welcome</h2>
+<div class="card"><p>Welcome to GameOn Study Support. Discover new subjects and enjoy learning.</p></div>
+</section>
+
+<section class="page">
+<span class="number">PAGE 02</span>
+<h2>📖 Reading</h2>
+<div class="card"><p>Reading helps develop vocabulary, imagination and understanding.</p></div>
+</section>
+
+<section class="page">
+<span class="number">PAGE 03</span>
+<h2>✏️ Note Taking</h2>
+<div class="card"><p>Organise your notes with headings, keywords and useful summaries.</p></div>
+</section>
+
+<section class="page">
+<span class="number">PAGE 04</span>
+<h2>🧠 Memory Skills</h2>
+<div class="card"><p>Try flashcards, quizzes and practice questions to remember information.</p></div>
+</section>
+
+<section class="page">
+<span class="number">PAGE 05</span>
+<h2>🔬 Science</h2>
+<div class="card"><p>Discover the natural world and explore how things work.</p></div>
+</section>
+
+<section class="page">
+<span class="number">PAGE 06</span>
+<h2>➗ Mathematics</h2>
+<div class="card"><p>Build confidence with numbers, calculations and problem solving.</p></div>
+</section>
+
+<section class="page">
+<span class="number">PAGE 07</span>
+<h2>🌍 Geography</h2>
+<div class="card"><p>Explore countries, landscapes, oceans and environments.</p></div>
+</section>
+
+<section class="page">
+<span class="number">PAGE 08</span>
+<h2>💡 Learning Tips</h2>
+<div class="card"><p>Break tasks into smaller steps and take regular breaks.</p></div>
+</section>
+
+<section class="page">
+<span class="number">PAGE 09</span>
+<h2>🎯 Your Goals</h2>
+<div class="card"><p>Set achievable goals and celebrate your learning progress.</p></div>
+</section>
+
+<section class="page">
+<span class="number">PAGE 10</span>
+<h2>🏆 YOU MADE IT!</h2>
+<div class="card"><p>You've reached the end of Study Support!</p></div>
+<a class="btn small" href="#games">UNLOCK GAMES ↓</a>
+</section>
+
+<section id="games">
+<h1>🎮 GAME ZONE</h1>
+<p>Welcome to the GameOn games directory. Choose a website to explore!</p>
+
+<input id="search" placeholder="🔎 Search games..." oninput="filterGames()">
+
+<div id="gameList">
+<a class="game" href="https://hydrovolter.web.app" target="_blank">🌊 Hydrovolter</a>
+<a class="game" href="https://duckmath.org" target="_blank">🦆 DuckMath</a>
+<a class="game" href="https://poki.com" target="_blank">🎮 Poki</a>
+<a class="game" href="https://www.crazygames.com" target="_blank">🔥 CrazyGames</a>
+<a class="game" href="https://itch.io/games" target="_blank">🎨 Itch.io</a>
+<a class="game" href="https://www.coolmathgames.com" target="_blank">🧠 Coolmath Games</a>
+<a class="game" href="https://www.miniclip.com" target="_blank">🏆 Miniclip</a>
+<a class="game" href="https://www.y8.com" target="_blank">⭐ Y8 Games</a>
+<a class="game" href="https://armorgames.com" target="_blank">🛡️ Armor Games</a>
+<a class="game" href="https://www.addictinggames.com" target="_blank">🎯 Addicting Games</a>
+<a class="game" href="https://www.kongregate.com" target="_blank">👑 Kongregate</a>
+<a class="game" href="https://www.newgrounds.com/games" target="_blank">🎭 Newgrounds</a>
+<a class="game" href="https://www.mathplayground.com" target="_blank">➗ Math Playground</a>
+<a class="game" href="https://www.friv.com" target="_blank">🎲 Friv</a>
+<a class="game" href="https://www.gamaverse.com" target="_blank">🌟 Gamaverse</a>
+</div>
+<p style="font-size:12px">External websites may have different availability depending on your location and network.</p>
+<p>© 2026 GameOn</p>
+</section>
+
+<script>
+function filterGames(){
+ const q=document.getElementById("search").value.toLowerCase();
+ document.querySelectorAll(".game").forEach(g=>{
+  g.style.display=g.textContent.toLowerCase().includes(q)?"block":"none";
+ });
+}
+</script>
+</body>
+</html>
